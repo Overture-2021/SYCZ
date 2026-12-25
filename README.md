@@ -1,6 +1,10 @@
 # 实中校园模型
 
-青岛西海岸新区实验初级中学（实中）的三维校园模型，可以在浏览器里自由漫游。无需安装，也不需要联网。
+青岛西海岸新区实验初级中学（实中）的三维校园模型，可以在浏览器里自由漫游。
+
+### ▶ [在线打开](https://overture-2021.github.io/SYCZ/)
+
+无需下载和安装，推荐使用电脑上的 Chrome 或 Edge。加载完成后单击画面即可开始。
 
 当前版本：**0.2.8**（2026 年 12 月 25 日） · [English](#english)
 
@@ -12,7 +16,9 @@
 
 （图片均为模型画面。）
 
-## 安装
+## 下载到电脑（离线使用）
+
+在线版打不开或加载太慢时，也可以下载后离线使用，内容完全相同。
 
 1. **下载**：点击 **[下载压缩包](https://github.com/Overture-2021/SYCZ/archive/refs/heads/main.zip)**（约 3 MB），得到 `SYCZ-main.zip`。也可以点本页上方绿色的 **Code** 按钮，再选 **Download ZIP**。
 2. **解压**：Windows 右键压缩包，选“全部解压缩”；macOS 双击压缩包。请不要在压缩包里直接打开。
@@ -56,7 +62,11 @@
 
 ## English
 
-A 3D model of the campus of Qingdao West Coast New Area Experimental Junior Middle School (实中) that you can walk around in a web browser. Nothing to install, and it runs offline.
+A 3D model of the campus of Qingdao West Coast New Area Experimental Junior Middle School (实中) that you can walk around in a web browser.
+
+**[Open it online](https://overture-2021.github.io/SYCZ/)** in Chrome or Edge on a computer. Nothing to download or install.
+
+To keep a copy that runs offline:
 
 1. **Download** the [ZIP](https://github.com/Overture-2021/SYCZ/archive/refs/heads/main.zip) (about 3 MB), or use the green **Code** button → **Download ZIP**.
 2. **Unzip it.** Do not open the page from inside the ZIP.
